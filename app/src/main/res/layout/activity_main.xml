@@ -1,0 +1,51 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- 显示 "Username" 的 TextView -->
+    <TextView
+        android:id="@+id/usernameLabel"
+        android:text="用户名:"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:layout_marginBottom="5dp" />
+
+    <!-- 输入用户名的 EditText -->
+    <EditText
+        android:id="@+id/usernameEditText"
+        android:hint="创建账号"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp" />
+
+    <!-- 显示 "Password" 的 TextView -->
+    <TextView
+        android:id="@+id/passwordLabel"
+        android:text="密码:"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:layout_marginBottom="5dp" />
+
+    <!-- 输入密码的 EditText -->
+    <EditText
+        android:id="@+id/passwordEditText"
+        android:hint="输入密码"
+        android:inputType="textPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp" />
+
+    <!-- 点击按钮 -->
+    <Button
+        android:id="@+id/loginButton"
+        android:text="添加"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:layout_marginBottom="20dp"/>
+</LinearLayout>
